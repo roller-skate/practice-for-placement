@@ -49,9 +49,9 @@ Explanation: The optimal solution is to remove the last three elements and the f
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.7 MB  
-**Submitted:** 2026-12-06T17:39:41.011Z  
+**Runtime:** 4 ms (beats 99.70%)  
+**Memory:** 101.5 MB (beats 78.56%)  
+**Submitted:** 2026-12-06T17:39:46.520Z  
 
 ```java
 class Solution {

@@ -44,9 +44,9 @@ Explanation: 7/-3 = -2.33333.. which is truncated to -2.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.6 MB  
-**Submitted:** 2026-12-07T18:00:34.404Z  
+**Runtime:** 2 ms (beats 65.43%)  
+**Memory:** 42.4 MB (beats 26.27%)  
+**Submitted:** 2026-12-07T18:00:39.094Z  
 
 ```java
 class Solution {
